@@ -1,0 +1,6 @@
+{
+  "name": "Pioneer Labs",
+  "description": "Corporate homepage and secure sub-project database for Pioneer Labs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

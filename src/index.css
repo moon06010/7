@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-black: #000000;
+  --color-brand-charcoal: #111111;
+  --color-brand-accent: #1c3d5a;
+  --color-brand-accent-light: #456b8c;
+  --font-sans: "Outfit", "Pretendard Variable", Pretendard, ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-brand-black);
+    color: #e2e8f0;
+    -webkit-font-smoothing: antialiased;
+  }
+}
